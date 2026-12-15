@@ -1,0 +1,16 @@
+{
+  "folders": [
+    {
+      "name": "Arm Firmware",
+      "path": "Firmware/arm"
+    },
+    {
+      "name": "Sleeve Firmware",
+      "path": "Firmware/sleeve"
+    },
+    {
+      "name": "ReFLEX Repo",
+      "path": "."
+    }
+  ]
+}

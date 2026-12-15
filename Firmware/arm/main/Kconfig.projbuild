@@ -1,0 +1,12 @@
+menu "ReFLEX board bring-up"
+
+    config REFLEX_RGB_LED_GPIO
+        int "Onboard addressable RGB LED GPIO (-1 disables the LED)"
+        range -1 63
+        default 48 if IDF_TARGET_ESP32S3
+        default -1
+        help
+            ESP32-S3-DevKitC-1 v1.1 uses GPIO 38. The original revision uses
+            GPIO 48. For a board without an addressable RGB LED, use -1.
+
+endmenu

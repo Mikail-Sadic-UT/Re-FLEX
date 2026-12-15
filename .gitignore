@@ -17,3 +17,7 @@ dist/
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Local VS Code settings
+/.vscode/settings.json
+/Firmware/*/.vscode/settings.json
