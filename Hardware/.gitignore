@@ -1,0 +1,12 @@
+# KiCad per-user settings and local history
+*.kicad_prl
+.history/
+
+# KiCad backups, autosaves, locks, and caches
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+\#auto_saved_files\#
+~*.lck
+fp-info-cache
