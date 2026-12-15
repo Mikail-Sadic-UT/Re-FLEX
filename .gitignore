@@ -1,7 +1,7 @@
 # Local environment settings
 .env
-.env.local
-.env.*.local
+.env.*
+!.env.example
 
 # Build output and dependencies
 node_modules/
